@@ -1,0 +1,86 @@
+[
+    {
+        "id": 5,
+        "message": "BGP-WISO",
+        "kategorie": "Unterricht",
+        "target_time": "2025-11-24T11:05:00",
+        "status": "aktiv",
+        "created_at": "2025-11-24T08:40:01.071055",
+        "recurring_type": "Einmalig",
+        "selected_weekdays": [],
+        "monthly_day": null,
+        "monthly_weekday_type": null,
+        "monthly_weekday_name": null,
+        "last_occurrence": null
+    },
+    {
+        "id": 1,
+        "message": "Mittag",
+        "kategorie": "Pause",
+        "target_time": "2025-11-24T12:40:00",
+        "status": "aktiv",
+        "created_at": "2025-11-21T08:53:18.905037",
+        "recurring_type": "W\u00f6chentlich",
+        "selected_weekdays": [
+            "Montag",
+            "Dienstag",
+            "Mittwoch",
+            "Donnerstag",
+            "Freitag"
+        ],
+        "monthly_day": null,
+        "monthly_weekday_type": null,
+        "monthly_weekday_name": null,
+        "last_occurrence": null
+    },
+    {
+        "id": 3,
+        "message": "Feierabend (Montag)",
+        "kategorie": "Feierabend",
+        "target_time": "2025-11-24T16:00:00",
+        "status": "aktiv",
+        "created_at": "2025-11-21T08:54:14.427855",
+        "recurring_type": "W\u00f6chentlich",
+        "selected_weekdays": [
+            "Montag"
+        ],
+        "monthly_day": null,
+        "monthly_weekday_type": null,
+        "monthly_weekday_name": null,
+        "last_occurrence": null
+    },
+    {
+        "id": 2,
+        "message": "Feierabend",
+        "kategorie": "Feierabend",
+        "target_time": "2025-11-25T15:40:00",
+        "status": "aktiv",
+        "created_at": "2025-11-21T08:53:48.369029",
+        "recurring_type": "W\u00f6chentlich",
+        "selected_weekdays": [
+            "Dienstag",
+            "Mittwoch",
+            "Donnerstag"
+        ],
+        "monthly_day": null,
+        "monthly_weekday_type": null,
+        "monthly_weekday_name": null,
+        "last_occurrence": null
+    },
+    {
+        "id": 4,
+        "message": "Feierabend (Freitag)",
+        "kategorie": "Feierabend",
+        "target_time": "2025-11-28T15:00:00",
+        "status": "aktiv",
+        "created_at": "2025-11-21T08:54:35.922923",
+        "recurring_type": "W\u00f6chentlich",
+        "selected_weekdays": [
+            "Freitag"
+        ],
+        "monthly_day": null,
+        "monthly_weekday_type": null,
+        "monthly_weekday_name": null,
+        "last_occurrence": null
+    }
+]

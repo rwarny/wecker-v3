@@ -1,0 +1,11 @@
+{
+    "kategorien": {
+        "Unterricht": "#FF6b6B",
+        "Pause": "#4ECDC4",
+        "Aufgabe": "#FFE66D",
+        "Sonstiges": "#95A5A6",
+        "Feierabend": "#008000"
+    },
+    "default_kategorie": "Pause",
+    "sound_enabled": true
+}
